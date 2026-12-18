@@ -1,0 +1,206 @@
+{
+  "basket": [
+    {
+      "item": "tomate",
+      "qty": 1,
+      "unit": "kg",
+      "price": 8.0
+    },
+    {
+      "item": "cebola",
+      "qty": 500,
+      "unit": "g",
+      "price": 3.0
+    },
+    {
+      "item": "ovos",
+      "qty": 1,
+      "unit": "dz",
+      "price": 9.0
+    },
+    {
+      "item": "queijo minas",
+      "qty": 400,
+      "unit": "g",
+      "price": 16.0
+    },
+    {
+      "item": "couve",
+      "qty": 2,
+      "unit": "un",
+      "price": 5.0
+    },
+    {
+      "item": "mandioca",
+      "qty": 1.5,
+      "unit": "kg",
+      "price": 7.5
+    },
+    {
+      "item": "feijao fradinho",
+      "qty": 500,
+      "unit": "g",
+      "price": 6.0
+    },
+    {
+      "item": "limao",
+      "qty": 6,
+      "unit": "un",
+      "price": 3.0
+    },
+    {
+      "item": "farinha de mandioca",
+      "qty": 500,
+      "unit": "g",
+      "price": 5.5
+    },
+    {
+      "item": "leite",
+      "qty": 1,
+      "unit": "l",
+      "price": 5.0
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Omelete da feira",
+      "minutes": 15,
+      "servings": 2,
+      "ingredients": [
+        {
+          "item": "ovos",
+          "qty": 4,
+          "unit": "un"
+        },
+        {
+          "item": "tomate",
+          "qty": 200,
+          "unit": "g"
+        },
+        {
+          "item": "cebola",
+          "qty": 100,
+          "unit": "g"
+        },
+        {
+          "item": "queijo minas",
+          "qty": 80,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "name": "Caldo de mandioca com couve",
+      "minutes": 40,
+      "servings": 4,
+      "ingredients": [
+        {
+          "item": "mandioca",
+          "qty": 800,
+          "unit": "g"
+        },
+        {
+          "item": "couve",
+          "qty": 1,
+          "unit": "un"
+        },
+        {
+          "item": "cebola",
+          "qty": 150,
+          "unit": "g"
+        },
+        {
+          "item": "leite",
+          "qty": 300,
+          "unit": "ml"
+        }
+      ]
+    },
+    {
+      "name": "Feijao fradinho com couve e farofa",
+      "minutes": 35,
+      "servings": 4,
+      "ingredients": [
+        {
+          "item": "feijao fradinho",
+          "qty": 400,
+          "unit": "g"
+        },
+        {
+          "item": "couve",
+          "qty": 1,
+          "unit": "un"
+        },
+        {
+          "item": "farinha de mandioca",
+          "qty": 150,
+          "unit": "g"
+        },
+        {
+          "item": "limao",
+          "qty": 1,
+          "unit": "un"
+        }
+      ]
+    },
+    {
+      "name": "Moqueca de peixe",
+      "minutes": 45,
+      "servings": 4,
+      "ingredients": [
+        {
+          "item": "peixe",
+          "qty": 800,
+          "unit": "g"
+        },
+        {
+          "item": "tomate",
+          "qty": 400,
+          "unit": "g"
+        },
+        {
+          "item": "leite de coco",
+          "qty": 400,
+          "unit": "ml"
+        },
+        {
+          "item": "limao",
+          "qty": 2,
+          "unit": "un"
+        }
+      ]
+    },
+    {
+      "name": "Bolo de fuba com queijo",
+      "minutes": 50,
+      "servings": 8,
+      "ingredients": [
+        {
+          "item": "fuba",
+          "qty": 300,
+          "unit": "g"
+        },
+        {
+          "item": "ovos",
+          "qty": 3,
+          "unit": "un"
+        },
+        {
+          "item": "leite",
+          "qty": 400,
+          "unit": "ml"
+        },
+        {
+          "item": "queijo minas",
+          "qty": 100,
+          "unit": "g"
+        },
+        {
+          "item": "acucar",
+          "qty": 200,
+          "unit": "g"
+        }
+      ]
+    }
+  ]
+}
